@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Higher or Lower</title>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;800&family=Nunito:wght@600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Higher or Lower</h1>
+  <p class="sub">Will the next card be higher or lower than this one? Aces are high. Three wrong guesses and the game ends.</p>
+
+  <div class="stats" aria-live="polite">
+    <div class="stat"><b id="score">0</b><span>Score</span></div>
+    <div class="stat"><b id="streak">0</b><span>Streak</span></div>
+    <div class="stat"><b id="best">0</b><span>Best</span></div>
+    <div class="stat"><b id="lives" class="lives">♥♥♥</b><span>Lives</span></div>
+    <div class="stat"><b id="left">51</b><span>Cards left</span></div>
+  </div>
+
+  <div class="table">
+    <div class="slot">
+      <div class="card flipped" id="currentCard"><div class="inner"><div class="face back"></div><div class="face front" id="currentFront"></div></div></div>
+      <p>Current card</p>
+    </div>
+    <div class="slot">
+      <div class="card" id="nextCard"><div class="inner"><div class="face back"></div><div class="face front" id="nextFront"></div></div></div>
+      <p>Next card</p>
+    </div>
+  </div>
+
+  <div class="msg" id="msg" role="status">Make your guess.</div>
+
+  <div class="controls">
+    <button id="higherBtn">▲ Higher</button>
+    <button id="lowerBtn">▼ Lower</button>
+  </div>
+  <div class="hint">Keyboard: ↑ or H for higher, ↓ or L for lower.</div>
+
+  <div class="over" id="over">
+    <div class="box">
+      <h2 id="overTitle">Game over</h2>
+      <p id="overText"></p>
+      <button id="againBtn">Play again</button>
+    </div>
+  </div>
+
+
+  <script src="script.js"></script>
+</body>
+</html>
