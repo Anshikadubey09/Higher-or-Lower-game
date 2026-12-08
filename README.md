@@ -32,5 +32,3 @@ Download or clone the repository and open `index.html` in any modern browser. No
 - CSS: flexbox, CSS variables, 3D transforms, media queries
 - JavaScript: arrays and objects, DOM manipulation, event listeners, timers (`setTimeout`), `localStorage`
 
-## Author
-Your Name, Your Class, IWT Assignment
